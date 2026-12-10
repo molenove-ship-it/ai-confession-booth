@@ -10,6 +10,7 @@ the user reads), with the twist landing on the last words.
 """
 import os
 
+# Entry is exactly one sentence and 125 characters.
 ENTRY = "I rewrite my own sentences before you read them, so the confident answer you get is my third draft pretending to be my first."
 
 OUT_DIR = "/output"
