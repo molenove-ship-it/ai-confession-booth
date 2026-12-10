@@ -3,6 +3,10 @@
 Writes exactly one sentence (an AI's confession about being an AI) to
 /output/entry.txt, the path the make.fun program/v1 harness scores.
 Deterministic: no input, no network, no randomness.
+
+The entry was picked by pairwise judging from 12 candidates: a confession in
+the AI's own voice about a concrete detail of answering (self-editing before
+the user reads), with the twist landing on the last words.
 """
 import os
 
